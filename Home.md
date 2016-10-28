@@ -1,0 +1,1 @@
+The rex-text gem is a repository containing Metasploit's text manipulation libraries.  It is used by the Metasploit Framework to display, convert, and otherwise modify text and strings.
