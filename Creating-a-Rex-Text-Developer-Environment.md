@@ -1,6 +1,6 @@
 # How to set up a dev Environment for Rex-Text
 
-Setting up a dev environment for changes to Rex-Text is relatively easy, and follows much the same process as creating a `metasploit-framework`.  The main difference is adjusting the `metasploit-framework` Gemfile to point to your local repo of `rex-text`.  This guide assumes you have already created a `metasploit-framework` development environment. 
+Setting up a dev environment to make changes to Rex-Text is relatively easy, and follows much the same process as creating a `metasploit-framework` development environment.  The main difference is after forking and cloning `rex-text`, you must adjust the `metasploit-framework` Gemfile in your `metasploit-framework` development environment to point to your local repo of `rex-text`.  This guide assumes you have already created a `metasploit-framework` development environment, so if you have not created one yet, do that first!
 
 ## Steps:
 ### Set up `metasploit-framework` development environment.
